@@ -1,0 +1,1 @@
+int square(int arg) { return arg * arg; }
